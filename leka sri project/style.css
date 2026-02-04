@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #fff0f5; 
+}
+form {
+  background: white;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+input, select, button {
+  padding: 5px;
+  margin: 5px;
+}
+table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 6px;
+  text-align: center;
+}
+th {
+  background: #ffd6e5;
+}
+.high {
+  background: #fff2cc;
+}
+#summary {
+  background: #ffe6ee;
+  padding: 10px;
+  margin-bottom: 15px;
+}
